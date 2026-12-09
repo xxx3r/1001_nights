@@ -1,0 +1,12 @@
+# EX0006b | Light Sleep — night receipt
+Dialogue began Dec 5, 2026; execution Dec 7, 2026 (America/Denver). Time spent across dialogue not reliably logged. Scope: bounded synthetic associative memory, no learned neural network.
+
+**Question / rivals.** Can S retain current-session bindings after context eviction, or does overlapping geometry and finite writing prevent retention? Secondary: does additional replay improve discrete accuracy? Human first derived the zero read, error and rank-one update; predicted orthogonal isolation, nonorthogonal interference and joint-error optimization; distinguished contradictory values from distinct temporal contexts. AI formalized the nonorthogonal example and drafted code (C overall, D implementation); independent human coding not assessed.
+
+**Method.** Frozen PROTOCOL.md; three seeds, two geometries, 32 sessions each, eight one-hot bindings, four fresh modular-offset queries per binding. Logical state-only eviction. Fixed delta writer, 0/1/2/4/8 passes; seven arms and stale/wrong controls. Independent scalar replay and oracle checked all trial coverage and counts.
+
+**Observed.** 73,536/73,536 scored, zero invalid. Primary correlated S8 3,072/3,072 (100%); retained lookup 3,072/3,072; empty 384/3,072 (12.5%). S8 512 bytes of session payload. S1 already 100%; correlated vector RMSE fell from 0.255126 (N1) to 0.027862 (N8). Wrong associations and stale states scored zero on eligible queries. All three seeds independently gave 1,024/1,024 primary successes. The checker found no disagreements outside allowed near-ties for secondary SVD-based arms; 1,536 adapter/combined query rows had multiple near-tied choices. A checker-only clarification tightened nonadapter tie handling after first verification; experiment results not rerun or changed.
+
+**PASS** for the frozen linear retention gate; no discrete advantage of repeated sleep at this geometry. No learned neural capability, actual transformer eviction, secure deletion, superior memory compression, or compute advantage established. Four offset variants reuse each binding read; not independent samples. Adapter rank results are classification results, not exact operator recovery. The Ninth Memory and creative recurrence remain hypotheses.
+
+**Learning / stop.** Human conceptually distinguished local correction from joint consistency. Remaining deficit: independently implement and verify a nonorthogonal writer. Do not reopen this verdict; a future night may test a separate harder condition.
