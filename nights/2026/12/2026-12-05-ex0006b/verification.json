@@ -1,0 +1,28 @@
+{
+  "coverage": 73536,
+  "near_tie_rows": 1536,
+  "secondary_adapter_mismatch_rows": 0,
+  "mismatch_examples": [],
+  "nonadapter_mismatches": 0,
+  "primary": {
+    "S8": [
+      3072,
+      3072,
+      1.0
+    ],
+    "KV": [
+      3072,
+      3072,
+      1.0
+    ],
+    "empty": [
+      384,
+      3072,
+      0.125
+    ],
+    "gap_pp": 0.0,
+    "gain_pp": 87.5
+  },
+  "primary_verdict": "PASS",
+  "method": "Independent scalar replay and oracle, SVD via same NumPy backend; near-ties allowed only for adapter and combined arms; all other discrete predictions checked with strict argmax and counts."
+}
