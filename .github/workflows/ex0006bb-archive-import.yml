@@ -1,0 +1,25 @@
+name: EX0006bb lossless archive import
+on:
+  push:
+    branches: [ex0006bb-evidence-import]
+    paths: [.github/workflows/ex0006bb-archive-import.yml]
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore original bytes and verify entire manifest
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd nights/2026/12/2026-12-09-ex0006bb/evidence
+          bash restore-originals.sh
+          git add -- trials.json stress_fixtures.json
+          git rm -r -- transfer restore-originals.sh
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Materialize original EX0006bb datasets after 14/14 checksum verification'
+          git push origin HEAD:refs/heads/ex0006bb-evidence-import
