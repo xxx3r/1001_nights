@@ -1,7 +1,7 @@
 # EX0006bb | The Dreaming Dancer
 December 9, 2026 (America/Denver). Independent follow-up to EX0006b Light Sleep.
 
-**Primary verdict: FAIL.** BB-01 PASS, BB-02 FAIL, BB-03 PASS, BB-04 PASS under its frozen numeric gate (tie with fixed structural search, no incremental recurrence benefit). C-01 and D-01 NOT RUN. This is a summary receipt; complete runnable evidence is in the separate EX0006bb_dreaming_dancer.zip delivered in chat, not yet imported into this repository.
+**Primary verdict: FAIL.** BB-01 PASS, BB-02 FAIL, BB-03 PASS, BB-04 PASS under its frozen numeric gate (tie with fixed structural search, no incremental recurrence benefit). C-01 and D-01 NOT RUN. This is a summary receipt; the complete original runnable evidence is archived in [evidence/](evidence/README.md), with all 14 original files covered by the [SHA-256 manifest](evidence/MANIFEST.sha256).
 
 ## Frozen design and observations
 Three paired seeds (17,29,41), 24 worlds/seed, 1,000 observations/world, mod-17 affine primitives, 16/32 record budgets. Independent future RNG, six bounded policies, 128 candidate cap. Primary gate: diversity rare-transfer accuracy >=10 percentage points above both distinct-LRU and random, routine accuracy no more than 10 points below better comparator. No retuning.
