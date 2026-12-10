@@ -23,3 +23,5 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Materialize original EX0006bb datasets after 14/14 checksum verification'
           git push origin HEAD:refs/heads/ex0006bb-evidence-import
+
+# Archive transfer: include the original separate verifier before restoration.
