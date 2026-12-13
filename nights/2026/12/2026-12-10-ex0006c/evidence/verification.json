@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "scientific_verdict": "PASS",
+  "checks": {
+    "protocol hash": 1,
+    "world coverage": 1,
+    "fixture identity": 54,
+    "orthogonal fixture": 108,
+    "spectrum": 432,
+    "calibration": 54,
+    "query fixture": 3456,
+    "trial coverage": 82944,
+    "scalar output": 82944,
+    "error metrics": 82944,
+    "scores": 82944,
+    "world counts costs": 1296,
+    "world diagnostics": 1296,
+    "no excess trials": 1,
+    "aggregate counts": 72,
+    "aggregate diagnostics": 72,
+    "aggregate cost and seed": 72,
+    "primary gate": 1,
+    "denominator": 1,
+    "break even": 1,
+    "verdict": 1
+  },
+  "total_assertions": 338695,
+  "max_scalar_output_difference": 3.552713678800501e-15,
+  "seconds": 5.6350495869999975,
+  "limitations": "Same assistant, independent scalar arithmetic and Gaussian elimination; verifies fixtures but does not independently regenerate RNG or instrument actual processor operations."
+}
