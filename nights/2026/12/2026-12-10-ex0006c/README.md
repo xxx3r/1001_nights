@@ -1,5 +1,7 @@
 # EX0006c | The Two Clocks ☉ ☾
 
+> **December 13 archival status:** C-01 was executed December 11 and passed its bounded linear gate. See [execution receipt](EXECUTION_RECEIPT.md) and [actual frozen protocol](evidence/PROTOCOL.md). The design snapshot below is preserved as originally merged in PR #7. Original remote evidence custody is partial (8/12 covered files plus manifest); four generated data files remain outstanding. [EX0006cc](../2026-12-13-ex0006cc/README.md) is proposed, NOT RUN.
+
 Dialogue: December 10–11, 2026 (America/Denver). SOMNIA (Self-Organizing Multi-timescale Neural Inference Architecture).
 
 **Status: NOT RUN. Prospective design draft; not an execution freeze.**
