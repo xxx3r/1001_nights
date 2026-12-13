@@ -23,3 +23,7 @@ git commit -m "Complete EX0006bb original evidence custody"
 git push
 ```
 Do not merge PR #6 until all 15 hashes pass. The importer does not change existing files, regenerate trials or make commits. No claim that either archive is complete remotely until all corresponding bytes are verified.
+
+## December 13 follow-up
+
+BB custody completed by owner upload, with all 15 local SHA-256 checks and all 16 remote blob identities (including manifest) matching; PR #6 merged at 7eae12e5b566d3db9aae88d714b116f57131f99e. The BB instructions above are historical. C custody branch is `ex0006c-evidence-custody`, based on that merge. Fresh local original archive check: 12/12 PASS; the eight previously imported C originals and manifest match the archive by Git blob identity. Remaining four data files require exact-byte transfer. Do not merge this custody branch until those four also match. No experiment rerun, no verdict change.
