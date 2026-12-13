@@ -1,10 +1,10 @@
 # EX0006c | The Two Clocks ☉ ☾
 
-> **December 13 archival status:** C-01 was executed December 11 and passed its bounded linear gate. See [execution receipt](EXECUTION_RECEIPT.md) and [actual frozen protocol](evidence/PROTOCOL.md). The design snapshot below is preserved as originally merged in PR #7. Original remote evidence custody is partial (8/12 covered files plus manifest); four generated data files remain outstanding. [EX0006cc](../2026-12-13-ex0006cc/README.md) is proposed, NOT RUN.
+> **December 13 archival status:** C-01 was executed December 11 and passed its bounded linear gate. See [execution receipt](EXECUTION_RECEIPT.md) and [actual frozen protocol](evidence/PROTOCOL.md). The design snapshot below is preserved as originally merged in PR #7. Original remote evidence custody is complete (12/12 covered files plus manifest; all 13 remote Git blob identities match the SHA-256-verified original archive). See [custody record](CUSTODY.md). [EX0006cc](../2026-12-13-ex0006cc/README.md) is proposed, NOT RUN.
 
 Dialogue: December 10–11, 2026 (America/Denver). SOMNIA (Self-Organizing Multi-timescale Neural Inference Architecture).
 
-**Status: NOT RUN. Prospective design draft; not an execution freeze.**
+**Historical design snapshot (before execution): NOT RUN. Prospective design draft; not an execution freeze.**
 
 Can reorganizing the computational substrate offline reduce necessary awake recurrence on fresh problems without losing functional accuracy or hiding the cost elsewhere?
 
