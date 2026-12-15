@@ -1,0 +1,262 @@
+{
+  "status": "DEVELOPMENT_ONLY",
+  "plan_sha256": "dbaac2cc70215ea94714c7bcf44c95f63a48811cf778a0e8668cfae929cc3b04",
+  "torch": "2.10.0+cpu",
+  "params": 3316,
+  "calibration_count_per_world": 768,
+  "development_count_per_world_per_exit": 64,
+  "results": {
+    "62001": {
+      "0": {
+        "exits": [
+          {
+            "k": 1,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 1.109901785850525
+          },
+          {
+            "k": 2,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 1.33403742313385
+          },
+          {
+            "k": 3,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 1.6659332513809204
+          },
+          {
+            "k": 4,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 2.0843288898468018
+          },
+          {
+            "k": 5,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 2.5676045417785645
+          },
+          {
+            "k": 6,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 3.0996947288513184
+          }
+        ],
+        "mean_zero_residual_drift": 0.2945145070552826
+      },
+      "1": {
+        "exits": [
+          {
+            "k": 1,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 0.4723467230796814
+          },
+          {
+            "k": 2,
+            "single": 14,
+            "chain": 2,
+            "mean_final_relative_error": 0.1863037645816803
+          },
+          {
+            "k": 3,
+            "single": 10,
+            "chain": 1,
+            "mean_final_relative_error": 0.13916745781898499
+          },
+          {
+            "k": 4,
+            "single": 26,
+            "chain": 3,
+            "mean_final_relative_error": 0.11714860796928406
+          },
+          {
+            "k": 5,
+            "single": 26,
+            "chain": 3,
+            "mean_final_relative_error": 0.11712031066417694
+          },
+          {
+            "k": 6,
+            "single": 28,
+            "chain": 3,
+            "mean_final_relative_error": 0.11553120613098145
+          }
+        ],
+        "mean_zero_residual_drift": 0.04590950533747673
+      },
+      "8": {
+        "exits": [
+          {
+            "k": 1,
+            "single": 32,
+            "chain": 0,
+            "mean_final_relative_error": 0.11240822076797485
+          },
+          {
+            "k": 2,
+            "single": 64,
+            "chain": 39,
+            "mean_final_relative_error": 0.047701604664325714
+          },
+          {
+            "k": 3,
+            "single": 64,
+            "chain": 45,
+            "mean_final_relative_error": 0.04507303610444069
+          },
+          {
+            "k": 4,
+            "single": 64,
+            "chain": 45,
+            "mean_final_relative_error": 0.04513334110379219
+          },
+          {
+            "k": 5,
+            "single": 64,
+            "chain": 45,
+            "mean_final_relative_error": 0.045121077448129654
+          },
+          {
+            "k": 6,
+            "single": 64,
+            "chain": 45,
+            "mean_final_relative_error": 0.04512269049882889
+          }
+        ],
+        "mean_zero_residual_drift": 0.014899319969117641
+      }
+    },
+    "62002": {
+      "0": {
+        "exits": [
+          {
+            "k": 1,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 1.0843802690505981
+          },
+          {
+            "k": 2,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 1.4567573070526123
+          },
+          {
+            "k": 3,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 1.9986581802368164
+          },
+          {
+            "k": 4,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 2.617919683456421
+          },
+          {
+            "k": 5,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 3.278515338897705
+          },
+          {
+            "k": 6,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 3.9630298614501953
+          }
+        ],
+        "mean_zero_residual_drift": 0.3790602385997772
+      },
+      "1": {
+        "exits": [
+          {
+            "k": 1,
+            "single": 0,
+            "chain": 0,
+            "mean_final_relative_error": 0.2612786293029785
+          },
+          {
+            "k": 2,
+            "single": 21,
+            "chain": 2,
+            "mean_final_relative_error": 0.11185842752456665
+          },
+          {
+            "k": 3,
+            "single": 17,
+            "chain": 4,
+            "mean_final_relative_error": 0.08755969256162643
+          },
+          {
+            "k": 4,
+            "single": 24,
+            "chain": 8,
+            "mean_final_relative_error": 0.07830245047807693
+          },
+          {
+            "k": 5,
+            "single": 22,
+            "chain": 5,
+            "mean_final_relative_error": 0.07964101433753967
+          },
+          {
+            "k": 6,
+            "single": 22,
+            "chain": 5,
+            "mean_final_relative_error": 0.07848440110683441
+          }
+        ],
+        "mean_zero_residual_drift": 0.0442468523979187
+      },
+      "8": {
+        "exits": [
+          {
+            "k": 1,
+            "single": 15,
+            "chain": 1,
+            "mean_final_relative_error": 0.13051870465278625
+          },
+          {
+            "k": 2,
+            "single": 64,
+            "chain": 56,
+            "mean_final_relative_error": 0.033316925168037415
+          },
+          {
+            "k": 3,
+            "single": 64,
+            "chain": 61,
+            "mean_final_relative_error": 0.028597859665751457
+          },
+          {
+            "k": 4,
+            "single": 64,
+            "chain": 62,
+            "mean_final_relative_error": 0.028332117944955826
+          },
+          {
+            "k": 5,
+            "single": 64,
+            "chain": 62,
+            "mean_final_relative_error": 0.028363913297653198
+          },
+          {
+            "k": 6,
+            "single": 64,
+            "chain": 62,
+            "mean_final_relative_error": 0.028355564922094345
+          }
+        ],
+        "mean_zero_residual_drift": 0.011450442485511303
+      }
+    }
+  },
+  "elapsed_seconds": 8.164867162704468,
+  "limitations": "No final seeds, full cost accounting, independent verifier, strong baseline or frozen scientific verdict."
+}

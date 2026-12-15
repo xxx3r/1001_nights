@@ -1,0 +1,2170 @@
+{
+  "protocol_sha256": "ab083c2cb94e4b346af0695236a71b3dab660a8e4a00fad2cc9bf39851c43882",
+  "code_sha256": "79f09ff5d6ce7b641e66d7efba5ab74ae91e413d87016baf2ea669fe94f80ec5",
+  "worlds": {
+    "17": {
+      "rows": {
+        "neural_0_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_0_2": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_0_3": {
+          "single": 31,
+          "chain": 1,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_0_4": {
+          "single": 62,
+          "chain": 26,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_0_5": {
+          "single": 77,
+          "chain": 56,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_0_6": {
+          "single": 86,
+          "chain": 77,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_1_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_1_2": {
+          "single": 1,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_1_3": {
+          "single": 35,
+          "chain": 6,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_1_4": {
+          "single": 65,
+          "chain": 36,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_1_5": {
+          "single": 80,
+          "chain": 63,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_1_6": {
+          "single": 87,
+          "chain": 82,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_4_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_4_2": {
+          "single": 16,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_4_3": {
+          "single": 59,
+          "chain": 19,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_4_4": {
+          "single": 82,
+          "chain": 67,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_4_5": {
+          "single": 89,
+          "chain": 84,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_4_6": {
+          "single": 96,
+          "chain": 93,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_16_1": {
+          "single": 1,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_16_2": {
+          "single": 68,
+          "chain": 34,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_16_3": {
+          "single": 96,
+          "chain": 92,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_16_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_16_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_16_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_64_1": {
+          "single": 82,
+          "chain": 39,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_64_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_64_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_64_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_64_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_64_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_256_1": {
+          "single": 94,
+          "chain": 80,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_256_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_256_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_256_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_256_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_256_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_1024_1": {
+          "single": 91,
+          "chain": 68,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_1024_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_1024_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_1024_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_1024_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_1024_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_2048_1": {
+          "single": 96,
+          "chain": 87,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_2048_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_2048_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_2048_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_2048_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_2048_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "direct_0_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_1_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 800826,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_4_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 3018984,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_16_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 11891616,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_64_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 47382144,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_256_1": {
+          "single": 5,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 189344256,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_1024_1": {
+          "single": 41,
+          "chain": 10,
+          "invalid": 0,
+          "prep": 757192704,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_2048_1": {
+          "single": 76,
+          "chain": 37,
+          "invalid": 0,
+          "prep": 1514323968,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "fixed_0_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 184,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 8
+        },
+        "fixed_0_2": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 368,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 8
+        },
+        "fixed_0_3": {
+          "single": 31,
+          "chain": 1,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 552,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 8
+        },
+        "fixed_0_4": {
+          "single": 62,
+          "chain": 26,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 736,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 8
+        },
+        "fixed_0_5": {
+          "single": 77,
+          "chain": 56,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 920,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 8
+        },
+        "fixed_0_6": {
+          "single": 86,
+          "chain": 77,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 1104,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 8
+        },
+        "newton_0_1": {
+          "single": 96,
+          "chain": 87,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 1030,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 0
+        },
+        "newton_0_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 2060,
+          "oracle_calls_per_chain": 20,
+          "retained_bytes": 0
+        },
+        "newton_0_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 3090,
+          "oracle_calls_per_chain": 30,
+          "retained_bytes": 0
+        },
+        "newton_0_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 4120,
+          "oracle_calls_per_chain": 40,
+          "retained_bytes": 0
+        },
+        "newton_0_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 5150,
+          "oracle_calls_per_chain": 50,
+          "retained_bytes": 0
+        },
+        "newton_0_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 6180,
+          "oracle_calls_per_chain": 60,
+          "retained_bytes": 0
+        },
+        "affine_0_1": {
+          "single": 93,
+          "chain": 80,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 80,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 480
+        },
+        "affine_0_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 328,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 480
+        },
+        "affine_0_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 576,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 480
+        },
+        "affine_0_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 824,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 480
+        },
+        "affine_0_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 1072,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 480
+        },
+        "affine_0_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 1320,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 480
+        },
+        "control_shift": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0
+        },
+        "control_zero": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0
+        },
+        "control_restore": {
+          "single": 96,
+          "chain": 87,
+          "invalid": 0
+        }
+      },
+      "drift": {
+        "0": 0.0,
+        "1": 0.0,
+        "4": 0.0,
+        "16": 0.0,
+        "64": 0.0,
+        "256": 0.0,
+        "1024": 0.0,
+        "2048": 0.0
+      },
+      "checkpoint_sha256_before_queries": "823c14c291c4d09667d6c2d396be318e193b89ec5463d7383173314f3cbbcc3d",
+      "neural_training_seconds": {
+        "0": 0.0003863539999997556,
+        "1": 0.01367896700000415,
+        "4": 0.022215778000003183,
+        "16": 0.05193148800000813,
+        "64": 0.17806294300001468,
+        "256": 0.6962366799999984,
+        "1024": 2.663992393000001,
+        "2048": 5.156444783000012
+      },
+      "direct_training_seconds": {
+        "0": 4.043099997375066e-05,
+        "1": 0.0009190329999739788,
+        "4": 0.0026167859999759457,
+        "16": 0.010342046999994636,
+        "64": 0.04770843299999683,
+        "256": 0.18207143299997597,
+        "1024": 0.6932063470000003,
+        "2048": 1.3265214639999954
+      }
+    },
+    "29": {
+      "rows": {
+        "neural_0_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_0_2": {
+          "single": 3,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_0_3": {
+          "single": 26,
+          "chain": 5,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_0_4": {
+          "single": 68,
+          "chain": 34,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_0_5": {
+          "single": 96,
+          "chain": 71,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_0_6": {
+          "single": 96,
+          "chain": 94,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_1_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_1_2": {
+          "single": 4,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_1_3": {
+          "single": 33,
+          "chain": 6,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_1_4": {
+          "single": 77,
+          "chain": 43,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_1_5": {
+          "single": 96,
+          "chain": 82,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_1_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_4_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_4_2": {
+          "single": 11,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_4_3": {
+          "single": 63,
+          "chain": 24,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_4_4": {
+          "single": 96,
+          "chain": 82,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_4_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_4_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_16_1": {
+          "single": 1,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_16_2": {
+          "single": 89,
+          "chain": 59,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_16_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_16_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_16_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_16_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_64_1": {
+          "single": 96,
+          "chain": 64,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_64_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_64_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_64_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_64_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_64_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_256_1": {
+          "single": 96,
+          "chain": 89,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_256_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_256_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_256_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_256_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_256_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_1024_1": {
+          "single": 96,
+          "chain": 91,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_1024_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_1024_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_1024_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_1024_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_1024_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_2048_1": {
+          "single": 96,
+          "chain": 83,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_2048_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_2048_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_2048_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_2048_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_2048_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "direct_0_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_1_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 800826,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_4_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 3018984,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_16_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 11891616,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_64_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 47382144,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_256_1": {
+          "single": 6,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 189344256,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_1024_1": {
+          "single": 57,
+          "chain": 13,
+          "invalid": 0,
+          "prep": 757192704,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_2048_1": {
+          "single": 80,
+          "chain": 21,
+          "invalid": 0,
+          "prep": 1514323968,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "fixed_0_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 184,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 8
+        },
+        "fixed_0_2": {
+          "single": 3,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 368,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 8
+        },
+        "fixed_0_3": {
+          "single": 26,
+          "chain": 5,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 552,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 8
+        },
+        "fixed_0_4": {
+          "single": 68,
+          "chain": 34,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 736,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 8
+        },
+        "fixed_0_5": {
+          "single": 96,
+          "chain": 71,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 920,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 8
+        },
+        "fixed_0_6": {
+          "single": 96,
+          "chain": 94,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 1104,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 8
+        },
+        "newton_0_1": {
+          "single": 96,
+          "chain": 89,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 1030,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 0
+        },
+        "newton_0_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 2060,
+          "oracle_calls_per_chain": 20,
+          "retained_bytes": 0
+        },
+        "newton_0_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 3090,
+          "oracle_calls_per_chain": 30,
+          "retained_bytes": 0
+        },
+        "newton_0_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 4120,
+          "oracle_calls_per_chain": 40,
+          "retained_bytes": 0
+        },
+        "newton_0_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 5150,
+          "oracle_calls_per_chain": 50,
+          "retained_bytes": 0
+        },
+        "newton_0_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 6180,
+          "oracle_calls_per_chain": 60,
+          "retained_bytes": 0
+        },
+        "affine_0_1": {
+          "single": 95,
+          "chain": 76,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 80,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 480
+        },
+        "affine_0_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 328,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 480
+        },
+        "affine_0_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 576,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 480
+        },
+        "affine_0_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 824,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 480
+        },
+        "affine_0_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 1072,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 480
+        },
+        "affine_0_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 1320,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 480
+        },
+        "control_shift": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0
+        },
+        "control_zero": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0
+        },
+        "control_restore": {
+          "single": 96,
+          "chain": 83,
+          "invalid": 0
+        }
+      },
+      "drift": {
+        "0": 0.0,
+        "1": 0.0,
+        "4": 0.0,
+        "16": 0.0,
+        "64": 0.0,
+        "256": 0.0,
+        "1024": 0.0,
+        "2048": 0.0
+      },
+      "checkpoint_sha256_before_queries": "06e1823fe9cccdc454ef85f9e0eb967ffded67a18f9add8bee82eca57affeb24",
+      "neural_training_seconds": {
+        "0": 5.6094999990818906e-05,
+        "1": 0.003973762999976316,
+        "4": 0.011375913999984277,
+        "16": 0.037554066999973656,
+        "64": 0.15036461099998633,
+        "256": 0.6223015819999773,
+        "1024": 2.517460227999976,
+        "2048": 5.022587301999977
+      },
+      "direct_training_seconds": {
+        "0": 5.224999998176827e-05,
+        "1": 0.000941070999999738,
+        "4": 0.0030208130000062283,
+        "16": 0.009525394000007736,
+        "64": 0.03438898199999585,
+        "256": 0.14556213099999127,
+        "1024": 0.6586497319999864,
+        "2048": 1.3707128239999804
+      }
+    },
+    "41": {
+      "rows": {
+        "neural_0_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_0_2": {
+          "single": 2,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_0_3": {
+          "single": 19,
+          "chain": 2,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_0_4": {
+          "single": 50,
+          "chain": 14,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_0_5": {
+          "single": 86,
+          "chain": 48,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_0_6": {
+          "single": 94,
+          "chain": 78,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_1_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_1_2": {
+          "single": 2,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_1_3": {
+          "single": 22,
+          "chain": 2,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_1_4": {
+          "single": 53,
+          "chain": 18,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_1_5": {
+          "single": 87,
+          "chain": 54,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_1_6": {
+          "single": 96,
+          "chain": 82,
+          "invalid": 0,
+          "prep": 4582080,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_4_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_4_2": {
+          "single": 13,
+          "chain": 1,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_4_3": {
+          "single": 33,
+          "chain": 8,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_4_4": {
+          "single": 84,
+          "chain": 50,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_4_5": {
+          "single": 94,
+          "chain": 83,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_4_6": {
+          "single": 96,
+          "chain": 91,
+          "invalid": 0,
+          "prep": 18144000,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_16_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_16_2": {
+          "single": 54,
+          "chain": 22,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_16_3": {
+          "single": 96,
+          "chain": 91,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_16_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_16_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_16_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 72391680,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_64_1": {
+          "single": 96,
+          "chain": 74,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_64_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_64_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_64_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_64_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_64_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 289382400,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_256_1": {
+          "single": 96,
+          "chain": 91,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_256_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_256_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_256_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_256_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_256_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 1157345280,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_1024_1": {
+          "single": 96,
+          "chain": 83,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_1024_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_1024_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_1024_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_1024_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_1024_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 4629196800,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "neural_2048_1": {
+          "single": 96,
+          "chain": 95,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 15616,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 31232
+        },
+        "neural_2048_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 31232,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 31232
+        },
+        "neural_2048_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 46848,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 31232
+        },
+        "neural_2048_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 62464,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 31232
+        },
+        "neural_2048_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 78080,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 31232
+        },
+        "neural_2048_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 9258332160,
+          "awake": 93696,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 31232
+        },
+        "direct_0_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_1_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 800826,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_4_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 3018984,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_16_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 11891616,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_64_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 47382144,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_256_1": {
+          "single": 13,
+          "chain": 2,
+          "invalid": 0,
+          "prep": 189344256,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_1024_1": {
+          "single": 67,
+          "chain": 15,
+          "invalid": 0,
+          "prep": 757192704,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "direct_2048_1": {
+          "single": 83,
+          "chain": 24,
+          "invalid": 0,
+          "prep": 1514323968,
+          "awake": 14256,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 28976
+        },
+        "fixed_0_1": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 184,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 8
+        },
+        "fixed_0_2": {
+          "single": 2,
+          "chain": 0,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 368,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 8
+        },
+        "fixed_0_3": {
+          "single": 19,
+          "chain": 2,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 552,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 8
+        },
+        "fixed_0_4": {
+          "single": 50,
+          "chain": 14,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 736,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 8
+        },
+        "fixed_0_5": {
+          "single": 86,
+          "chain": 48,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 920,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 8
+        },
+        "fixed_0_6": {
+          "single": 94,
+          "chain": 78,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 1104,
+          "oracle_calls_per_chain": 12,
+          "retained_bytes": 8
+        },
+        "newton_0_1": {
+          "single": 96,
+          "chain": 90,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 1030,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 0
+        },
+        "newton_0_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 2060,
+          "oracle_calls_per_chain": 20,
+          "retained_bytes": 0
+        },
+        "newton_0_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 3090,
+          "oracle_calls_per_chain": 30,
+          "retained_bytes": 0
+        },
+        "newton_0_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 4120,
+          "oracle_calls_per_chain": 40,
+          "retained_bytes": 0
+        },
+        "newton_0_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 5150,
+          "oracle_calls_per_chain": 50,
+          "retained_bytes": 0
+        },
+        "newton_0_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 0,
+          "awake": 6180,
+          "oracle_calls_per_chain": 60,
+          "retained_bytes": 0
+        },
+        "affine_0_1": {
+          "single": 95,
+          "chain": 88,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 80,
+          "oracle_calls_per_chain": 0,
+          "retained_bytes": 480
+        },
+        "affine_0_2": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 328,
+          "oracle_calls_per_chain": 2,
+          "retained_bytes": 480
+        },
+        "affine_0_3": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 576,
+          "oracle_calls_per_chain": 4,
+          "retained_bytes": 480
+        },
+        "affine_0_4": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 824,
+          "oracle_calls_per_chain": 6,
+          "retained_bytes": 480
+        },
+        "affine_0_5": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 1072,
+          "oracle_calls_per_chain": 8,
+          "retained_bytes": 480
+        },
+        "affine_0_6": {
+          "single": 96,
+          "chain": 96,
+          "invalid": 0,
+          "prep": 131910,
+          "awake": 1320,
+          "oracle_calls_per_chain": 10,
+          "retained_bytes": 480
+        },
+        "control_shift": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0
+        },
+        "control_zero": {
+          "single": 0,
+          "chain": 0,
+          "invalid": 0
+        },
+        "control_restore": {
+          "single": 96,
+          "chain": 95,
+          "invalid": 0
+        }
+      },
+      "drift": {
+        "0": 0.0,
+        "1": 0.0,
+        "4": 0.0,
+        "16": 0.0,
+        "64": 0.0,
+        "256": 0.0,
+        "1024": 0.0,
+        "2048": 0.0
+      },
+      "checkpoint_sha256_before_queries": "f8407ba04b725bd04df1cd23b09be65e2d9c71ca859a0fba5fb8936e63fe43bc",
+      "neural_training_seconds": {
+        "0": 5.404199998793047e-05,
+        "1": 0.003006998999978805,
+        "4": 0.009558392000002414,
+        "16": 0.03554683599998043,
+        "64": 0.15483150599999362,
+        "256": 0.586542828000006,
+        "1024": 2.429074791000005,
+        "2048": 4.749133718999985
+      },
+      "direct_training_seconds": {
+        "0": 4.3215999994572485e-05,
+        "1": 0.0007404849999943508,
+        "4": 0.0027160779999917395,
+        "16": 0.011447457999992139,
+        "64": 0.0450594849999959,
+        "256": 0.16957690799998204,
+        "1024": 0.627289621999978,
+        "2048": 1.1965560669999888
+      }
+    }
+  },
+  "cost_proxy": {
+    "neural_awake": 7808,
+    "direct_forward": 7128,
+    "fixed_awake": 92,
+    "newton_awake": 515,
+    "affine_refine": 124,
+    "affine_init": 40,
+    "neural_train_update": 4520640,
+    "direct_train_update": 739386,
+    "calibration": 61440,
+    "affine_fit": 131910
+  },
+  "torch": "2.10.0+cpu",
+  "numpy": "2.3.5",
+  "elapsed_seconds": 19.493483389000005,
+  "planned_per_world_per_arm": 96
+}
