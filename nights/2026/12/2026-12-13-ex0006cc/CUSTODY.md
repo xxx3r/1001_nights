@@ -1,0 +1,3 @@
+# Evidence custody (December 14, 2026 local)
+Original owner-uploaded EX0006cc_qualification ZIP SHA-256: 3d179d54efce28179a3390748185865d1195473220191de30b0f9c317550cfc7.
+All 9 manifest entries verified locally; check_summary.py rerun PASS. Eight of ten archive members (including manifest) imported byte-identically into evidence/. Remaining original members results.json and qualification.json must be imported from the owner archive or supplied Git patch. Do not describe repository evidence as complete until all manifest members are present and verified. Root Markdown files are identical copies of originals. CC remains NOT RUN; no change to historical verdict.

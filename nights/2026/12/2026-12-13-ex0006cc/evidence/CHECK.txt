@@ -1,0 +1,1 @@
+PASS: plan hash, two-attempt cap, world/exit coverage, aggregate bounds, K2 ceiling and zero drift. Not independent prediction verification.

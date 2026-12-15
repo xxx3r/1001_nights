@@ -1,0 +1,8 @@
+# EX0006cc development qualification stop
+Local session Dec 14, 2026. Human exercise H/C complete from previous conversation; owner approved split CC-02a/b. AI implementation D. Original 90% floor and error rule unchanged.
+
+Question: Can a residual-conditioned learned preconditioner qualify the two-clock contrast? Rival: supplied structure or a shallow-training ceiling, not deeper preparation, accounts for competence. Two predeclared attempts (64/256 updates per block), original development seeds 62001/62002, 128 chains per arm. Fresh dev confirmation only if selection qualifies. No final seeds or query fixtures generated. 
+
+Result: each attempt N1/K2=N1/K6=N8/K2=N8/K6=128/128; N1/K1=72/128 then 105/128; N8/K1=86/128 then 124/128; N0/K6=96/128 both. Zero residual drift 0 in all measured arms/worlds; structural property for finite outputs, not learned halting. Kmin N1=N8=2. Both attempts fail the discriminating dev contrast, so no confirmation and no final protocol freeze. Aggregate checker passes; no independent prediction replay, cost accounting or strong baselines. Architecture and supplied .7I changed relative to original pilot; not a matched causal attribution. Full archived JSON is aggregate counts, not per-query raw predictions. Runtime 24.66 s for this continuation.
+
+**EX0006cc CC-01/02a/02b/03/04/05: NOT RUN.** Qualification failed; scientific claims remain untested. No further tuning of this bounded pilot. Possible independent future design: use predeclared shorter training intervals or harder separately motivated worlds and evaluate depth and error/cost frontier; no retroactive changes. Learned skill: a structural constraint can solve one failure mode while removing the sensitivity needed to test another hypothesis.
