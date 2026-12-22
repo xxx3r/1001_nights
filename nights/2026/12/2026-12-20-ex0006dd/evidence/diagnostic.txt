@@ -1,0 +1,14 @@
+701 1 old tr 236 2048 0.1938
+701 1 old val 14 256 0.1993
+701 2 old tr 10 2048 0.3539
+701 2 old val 0 256 0.3601
+old errors increased 255 of 256 hits retained 0
+701 2 new tr 165 2048 0.2025
+701 2 new val 9 256 0.2188
+702 1 old tr 299 2048 0.1875
+702 1 old val 26 256 0.1983
+702 2 old tr 8 2048 0.3323
+702 2 old val 1 256 0.3325
+old errors increased 250 of 256 hits retained 0
+702 2 new tr 152 2048 0.2083
+702 2 new val 11 256 0.222

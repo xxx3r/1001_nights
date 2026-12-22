@@ -1,0 +1,9 @@
+701 1 initial [0, 0, 0, 0] 0 256 median 0.6062
+701 1 trained [3, 8, 2, 1] 14 256 median 0.1993
+701 2 initial [0, 0, 0, 0, 0, 0, 0, 0] 0 512 median 0.6028
+701 2 trained [0, 0, 0, 0, 4, 3, 2, 0] 9 512 median 0.2798
+702 1 initial [0, 0, 0, 0] 0 256 median 0.604
+702 1 trained [5, 17, 1, 3] 26 256 median 0.1983
+702 2 initial [0, 0, 0, 0, 0, 0, 0, 0] 0 512 median 0.6176
+702 2 trained [1, 0, 0, 0, 2, 3, 4, 2] 12 512 median 0.2752
+Replay verified. DD-00 accuracy gate False
