@@ -20,3 +20,15 @@ Checked bibliographic records/abstracts December 14, 2026; not a full literature
 
 ## Internal lineage
 EX0006a linear compilation; EX0006b associative memory; EX0006bb Lethe, Ninth Memory, creative recurrence (primary FAIL preserved); [EX0006c execution receipt](../2026-12-10-ex0006c/EXECUTION_RECEIPT.md); [EX0006cc design](../2026-12-13-ex0006cc/DESIGN.md). D remains future. Original MASOTimeAE [Field / Program Synthesis Doctrine](https://github.com/xxx3r/Grav_grav/blob/ce451c18bc8e9bf8527e21a2a3faa5416dd33044/relativity_engine/docs/s03/S03_FIELD_PROGRAM_SYNTHESIS_DOCTRINE.md) and [STYLE Historical Program Geometry](https://github.com/xxx3r/Grav_grav/blob/ce451c18bc8e9bf8527e21a2a3faa5416dd33044/relativity_engine/docs/s03/STYLE_HISTORICAL_PROGRAM_GEOMETRY.md) are inherited pointers, not freshly reviewed here. No cross-project authority or empirical claims transferred.
+
+## The rock and the channel
+
+On the first morning the surfer struck a rock. On the second, the surfer stayed ashore. By the third morning the record showed two days without another collision.
+
+Someone asked how many waves the surfer had caught.
+
+Memory −9 keeps the circumstances of the collision. Memory 9 keeps the route through the narrow channel when the tide changes. A book that remembers only one of them can make a poor teacher look remarkably successful.
+
+M's December 21 question was whether the evolving Accursed Tensor could itself be the world a learner predicts. [StepJEPA](https://arxiv.org/abs/2611.40377v1) supplies an example of supervising transitions between representations of reasoning steps. We propose forecasting the consequences of a memory intervention. [Bounou and LeCun](https://arxiv.org/abs/2612.27954v1) optimize intermediate latent states and actions with consistency constraints. A later planner could explore sequences of edits. Every imagined outcome still owes us an actual replay.
+
+The two papers address different problems. Neither tested the protective value of a rare counterexample. That is the work of [E](E-01.md) and [EE](EE.md).

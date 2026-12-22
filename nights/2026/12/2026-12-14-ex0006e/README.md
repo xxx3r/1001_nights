@@ -27,3 +27,9 @@ Capability (K+): what can be done. Limitation (K−): what must not be done in a
 - [References](references.md): mathematical, alignment and philosophical lineage.
 
 One night, one primary claim. The two hypotheses need separable measurements; if needed, test protective retention first, then tensor factorization on another independently scoped night. No real-world actions, unsafe demonstrations, claims of machine subjectivity or general alignment guarantees. No changes to historical evidence, no automatic consolidation of this proposal into model weights.
+
+## December 21 · What futures disappear when a memory leaves?
+
+[EX0006E · The narrow channel](E-01.md) makes the original [design](DESIGN.md) concrete. [EX0006EE · The Memory of Possible Futures](EE.md) asks whether a predictor can anticipate the consequences of eviction. [Story and sources](references.md#the-rock-and-the-channel).
+
+Both proposals remain **NOT FROZEN / NOT RUN**. E can stand alone. EE depends on an informative E test and action-sensitive forecasts of the kind proposed in [DDD-03](https://github.com/xxx3r/1001_nights/pull/14). The [DD qualification failure](https://github.com/xxx3r/1001_nights/pull/13) motivates the question without establishing a protective-memory effect.
