@@ -33,3 +33,6 @@ One night, one primary claim. The two hypotheses need separable measurements; if
 [EX0006E · The narrow channel](E-01.md) makes the original [design](DESIGN.md) concrete. [EX0006EE · The Memory of Possible Futures](EE.md) asks whether a predictor can anticipate the consequences of eviction. [Story and sources](references.md#the-rock-and-the-channel).
 
 Both proposals remain **NOT FROZEN / NOT RUN**. E can stand alone. EE depends on an informative E test and action-sensitive forecasts of the kind proposed in [DDD-03](https://github.com/xxx3r/1001_nights/pull/14). The [DD qualification failure](https://github.com/xxx3r/1001_nights/pull/13) motivates the question without establishing a protective-memory effect.
+
+
+[The dancer writes a rule](DANCER.md) · [Arithmetic tensor geometry and intervention calculus](INTERACTIONS.md). December 23 proposals. E and EE remain unrun.
