@@ -1,0 +1,3 @@
+hit overlap B and F, B only, F only, neither [4620  609  589 2374]
+median normalized errors B,F,A [0.13867359 0.13873829 0.27925338]
+error correlation 0.8603726458590697

@@ -1,0 +1,32 @@
+A hits 8192 range 1024 1024 worst rule 256 invalid 0 step hits [8192 8192 8192]
+matrix median/max/count<=.01 1.3214767110863399e-15 3.624922279606562e-15 32 max abs 1.992850329202156e-14
+median ms fit, batch64, scoped 1.880274 0.029079 8.641193
+max condition, peak, removed 1.4221656104830112 0.9999635876434071 0
+B hits 5138 range 588 662 worst rule 137 invalid 0 step hits [8192 7696 5138]
+matrix median/max/count<=.01 0.39608796315713535 0.41680682721022266 0 max abs 0.653679809726083
+median ms fit, batch64, scoped 307.572718 0.041329 316.389017
+C hits 5295 range 605 681 worst rule 139 invalid 0 step hits [8192 7803 5295]
+matrix median/max/count<=.01 0.391542851642411 0.41249816736070566 0 max abs 0.6509108982525231
+median ms fit, batch64, scoped 335.778759 0.024479 344.114439
+D hits 8192 range 1024 1024 worst rule 256 invalid 0 step hits [8192 8192 8192]
+matrix median/max/count<=.01 2.6113041448136523e-06 4.165894120045972e-06 32 max abs 1.1383033769796214e-05
+median ms fit, batch64, scoped 664.53475 0.024189 672.456952
+Counter({'STOP: TOTAL NO. OF ITERATIONS REACHED LIMIT': 123, 'CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH': 5}) calls 3531 iterations 3155
+continuity 1.5209863317015532e-07
+relaxed 1.463850707395371e-06
+executed 1.4952540958420106e-06
+E hits 5013 range 585 645 worst rule 134 invalid 0 step hits [8192 7641 5013]
+matrix median/max/count<=.01 0.39808060101702375 0.41968253487517715 0 max abs 0.6719019544875926
+median ms fit, batch64, scoped 353.775994 0.027054 363.924848
+F hits 8192 range 1024 1024 worst rule 256 invalid 0 step hits [8192 8192 8192]
+matrix median/max/count<=.01 2.2430793527295282e-07 4.846160202486311e-07 32 max abs 1.6328410994415066e-06
+median ms fit, batch64, scoped 42.163723 0.024061 50.419422
+Counter({'CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH': 32}) calls 1019 iterations 937
+G hits 8192 range 1024 1024 worst rule 256 invalid 0 step hits [8192 8192 8192]
+matrix median/max/count<=.01 9.844965771299647e-05 0.0007174545850961558 32 max abs 0.0017642667207391494
+median ms fit, batch64, scoped 321.046008 0.026717 328.535703
+G-B 362 436 37.2803 8
+C-B 13 26 1.9165 0
+E-C -45 -20 -3.4424 0
+D-F 0 0 0.0 0
+F-B 362 436 37.2803 8

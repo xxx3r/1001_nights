@@ -17,3 +17,8 @@ Keep logical time t, awake refinement k and offline update n separate. A good ne
 One question per session. Before coding record M's hypothesis, rival, denominator, confounder and falsifier, or mark D for AI-only practice. Before outcomes freeze the world generator, fresh disjoint seeds, draw order, development stop, exact architecture and optimizer, resource tolerances, primary comparison, uncertainty rule, thresholds, checker and hashes. No DD blind seeds or rescue of closed nights. Use disposable CPU learners, separate development and blind trajectories, no evaluation examples for rehearsal. Stop within four hours including receipt.
 
 Report each paired world, worst group and differences, with worlds as replication units. Invalid predictions count as misses. Broken independence or scorer means INCONCLUSIVE. Qualification failure leaves dependent work NOT RUN. Preserve failed proposals, per-query predictions, costs, fixtures, checkpoints and a separate forward and score replay. Report trainable and total scalars, bytes including optimizer and replay, teacher calls, actual refinements, MACs, nonlinear operations, CPU time and Q64 lifecycle cost including verification. Keep effectiveness and economics separate.
+
+
+## December 23 · Execution index
+
+[Final sequence and gates](SEQUENCE.md) · [The first beat is a promise](ADJACENT.md) · [Dancer and active inference](https://github.com/xxx3r/1001_nights/pull/10). The earlier prospective texts remain as design history.

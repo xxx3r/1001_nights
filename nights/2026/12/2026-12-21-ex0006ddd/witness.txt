@@ -1,0 +1,8 @@
+-1 bass (-1, 0) 0 -1
+-1 bell (-1, 0) -1 0
+1 bass (0, 1) 1 0
+1 bell (0, 1) 0 1
+pose best exact two-probe signature 1 / 4
+pose+velocity best exact two-probe signature 2 / 4
+pose+motif best exact two-probe signature 2 / 4
+all best exact two-probe signature 4 / 4
