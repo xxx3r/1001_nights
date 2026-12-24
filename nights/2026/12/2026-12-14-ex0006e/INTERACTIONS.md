@@ -32,3 +32,7 @@ Set f(i,j)=diag(1−ij,ij) for two binary switches. Every realized output has ma
 Contract a block exactly on its open boundary first. Declare external site coordinates, index dimensions, coefficient ring, decoder and error budgets. Compare exact elimination, SVD and a dyadic alternative including all new routing costs. Require unchanged external responses under held-out patches, including Memory −9 and its valid neighbor. Include an unchanged block as a candidate. Monotone cost is then a selection rule. A plateau need not saturate a lower bound or define an RG fixed point.
 
 For propagated error e' = A e + δ use ‖e'‖∞ ≤ ‖A‖∞ ‖e‖∞ + ‖δ‖∞ and ‖e'‖p ≤ max(‖A‖p ‖e‖p,‖δ‖p) in a compatible arithmetic model. Simple sum/max bookkeeping requires nonexpansion or an already propagated error. Division by p amplifies p-adic error. No automatic survival of short wires or modular invariants. A first future test should use a known shared-index target and a specified pair of routes before attempting neural compression.
+
+## A measured coordinate check
+
+[02A exploratory audit](https://github.com/xxx3r/1001_nights/blob/f3f066ce2b9b661c768e911bfc8967fe3251b3fe/nights/2026/12/2026-12-21-ex0006ddd/02A/MECHANISM.md) tested a conjugated one-coordinate deletion on 8192 learned trajectories. Maximum component discrepancy below 7e−15 with a transported intervention. Median L2 discrepancy 1.2015 for a naive same-index deletion. This is a change-of-basis sanity check. E and EE remain unrun.
