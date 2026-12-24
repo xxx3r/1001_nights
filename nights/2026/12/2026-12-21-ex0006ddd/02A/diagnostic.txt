@@ -1,0 +1,4 @@
+B1 max condition, gap [1.08473019e+00 3.55271368e-15] hits using inverse decoder 7061.0 median world local errors [0.05515497 0.05280029 0.05118858]
+D1 max condition, gap [1.40757190e+00 3.10862447e-15] hits using inverse decoder 7045.0 median world local errors [0.05746298 0.05461504 0.05298603]
+E1 max condition, gap [1.09029703e+00 3.10862447e-15] hits using inverse decoder 7024.0 median world local errors [0.05451679 0.05235976 0.05107384]
+S0 max condition, gap [1.49474109e+00 3.55271368e-15] hits using inverse decoder 4196.0 median world local errors [0.07850155 0.07665543 0.073999  ]

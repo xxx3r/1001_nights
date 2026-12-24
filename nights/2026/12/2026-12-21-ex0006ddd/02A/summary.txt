@@ -1,0 +1,21 @@
+A total 0 0.0 pass 0 invalid 0 worst rule 0 families [0 0] CPU ms fit/q64/total [2.758102e+02 1.304000e-01 2.965899e+02]
+rank & var minima [15.62853092  0.98136382 13.13269717  1.03676091] train hits 0 step hits [302   0   0] forced [ 302  591 1018]
+B total 6798 82.983 pass 6 invalid 0 worst rule 180 families [3437 3361] CPU ms fit/q64/total [2.952514e+02 1.446000e-01 3.088659e+02]
+rank & var minima [15.82903393  0.98506987 14.3613829   1.37935514] train hits 14661 step hits [8192 8076 6798] forced [8192 8192 8192]
+C total 56 0.684 pass 0 invalid 0 worst rule 0 families [22 34] CPU ms fit/q64/total [3.143958e+02 1.319000e-01 3.300626e+02]
+rank & var minima [15.52133733  0.94036428 13.75238792  1.18920407] train hits 219 step hits [7255  821   56] forced [7255 7631 7869]
+D total 6776 82.715 pass 6 invalid 0 worst rule 159 families [3417 3359] CPU ms fit/q64/total [2.875754e+02 1.248000e-01 3.030324e+02]
+rank & var minima [15.57843033  0.99212953 13.48225928  1.44110728] train hits 14526 step hits [8192 8068 6776] forced [8192 8192 8192]
+E total 6759 82.507 pass 6 invalid 0 worst rule 175 families [3426 3333] CPU ms fit/q64/total [3.332683e+02 1.279000e-01 3.486738e+02]
+rank & var minima [15.82573544  0.97462957 14.37810638  1.36416991] train hits 14671 step hits [8192 8082 6759] forced [8192 8192 8192]
+F total 64 0.781 pass 0 invalid 0 worst rule 0 families [22 42] CPU ms fit/q64/total [2.82213e+02 1.18100e-01 2.98722e+02]
+rank & var minima [15.58808607  0.94573474 13.74655498  1.20615699] train hits 238 step hits [7290  804   64] forced [7290 7661 7882]
+S total 2953 36.047 pass 0 invalid 0 worst rule 74 families [1281 1672] CPU ms fit/q64/total [3.194897e+02 1.429000e-01 3.360133e+02]
+rank & var minima [15.50806083  0.10583215 15.06702629  0.12947834] train hits 6657 step hits [8192 7130 2953] forced [8192 8192 8192]
+R total 8192 100.0 pass 8 invalid 0 worst rule 256 families [4096 4096] CPU ms fit/q64/total [ 1.6865  0.0262 10.0391]
+D-E -46 55 0.20751953125 clear 1
+D-B -65 60 -0.2685546875 clear 1
+D-S 381 569 46.66748046875 clear 8
+C-F -4 3 -0.09765625 clear 0
+C-A 2 15 0.68359375 clear 0
+dev fit CPU seconds 8.718002239999999

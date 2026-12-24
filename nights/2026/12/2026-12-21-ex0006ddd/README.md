@@ -22,3 +22,5 @@ Report each paired world, worst group and differences, with worlds as replicatio
 ## December 23 · Execution index
 
 [Final sequence and gates](SEQUENCE.md) · [The first beat is a promise](ADJACENT.md) · [Dancer and active inference](https://github.com/xxx3r/1001_nights/pull/10). The earlier prospective texts remain as design history.
+
+[02A results](02A/README.md) · December 23. Paired readiness failed. 02B, 02C and 03 remain NOT RUN.
