@@ -1,0 +1,15 @@
+# The rail, the grind and the landing · E and EE preparation
+Prospective supplement to [paired retention](FORKS.md). #15 tracks execution.
+
+## The camera at the landing
+02BBB · The Three R’s. The controller landed 15,844 of 16,384 noisy half-observation runs within tolerance. Only 237 stayed within tolerance throughout. Median absolute error grew from 1.45 at step 12 to 2.96 at 48 while target norm grew from 8.50 to 34.65. Fixed late timing matched or exceeded the learned policy at each checkpoint. These correlated observations in eight familiar worlds motivate the design. They cannot qualify a new policy.
+
+## The unchosen action
+At a common prefix clone the full state, policy version, memory, optimizer if mutable, sensor noise and future rule stream. Replay wait, observation with a specified correction and safe abstention. Preserve the realized trace and every simulated trace separately. Never feed future labels or hypothetical observations into the live controller. Price each observation and log offline simulation, storage and awake compute separately. Learn the expected loss difference between waiting and looking minus the cost of looking. Compare the estimate to actual paired changes, including direction, magnitude, gains, damage and uncertainty. Guard against a policy that always waits for the final check.
+
+[Alexander, Castaneda, Compher and Martinez, 2110.06890v3](https://arxiv.org/abs/2110.06890v3), Example 2 and §5. An extended environment can condition its outputs on the agent’s hypothetical behavior. Offline replay by itself does not establish self-reflection. As a separate probe, let the evaluator simulate the same frozen agent on an altered history and score a precommitted forecast of its choice. Control with another agent, a shuffled history and an action-frequency baseline. Verify the live state is unchanged. Test on unseen ancestors. Distinguish a correct forecast from a useful intervention.
+
+## A failure can contain a skill
+Preserve trajectory ID, parent digest, environment version, stage, context, action, first violation, duration, worst deviation and time, terminal signed margin, irreversible consequences, recovery actions and their verified effects. Record the loss scale and its denominator. A missed entry, lost balance and a failed landing call for different interventions. Keep severity and independent hazard labels distinct. A later recovery never erases an irreversible event.
+
+Link K− to the nearest valid K+ continuation and to any successful recovery inside the failed trace. Leave K? unlabelled. Test removing the warning alone, the recovery alone, both, or neither at equal charged bytes. Score repeat failures, recovery retention, false vetoes, time within tolerance and endpoint jointly. Keep original E lamp protocol separate. For EE predict each effect before eviction, restore and check. Never qualify on previously studied witnesses.

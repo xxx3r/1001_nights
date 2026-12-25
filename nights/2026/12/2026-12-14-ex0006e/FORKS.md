@@ -17,3 +17,6 @@ A Born-inspired sampling hypothesis only. Specify a finite feasible menu externa
 ## #17 · After the longer run
 
 [Boundary cases](https://github.com/xxx3r/1001_nights/blob/1384f7970a0a923556ccdda8f5dce43a3a591a1b/nights/2026/12/2026-12-24-ex0006ddd-02bb/flips.csv) · [02BB evidence](https://github.com/xxx3r/1001_nights/blob/1384f7970a0a923556ccdda8f5dce43a3a591a1b/nights/2026/12/2026-12-24-ex0006ddd-02bb/NIGHT_CARD.md). Mixed precision lost four correct pairs and gained seven. Preserve the continuous signed margin to the 15% boundary, severity and context alongside the binary crossing. Compare severe and near-threshold losses separately. Group repeated starts together. These rows are development-only and must never qualify a memory policy. The old witness tilt scored 338 joint hits versus 281 for ordinary extra rows and 441 for plain PCA12 out of 32,768. There is no qualified benefit from weighting this subspace by prior failures. Include simple all-coordinate precision controls before paying for a learned memory. Joint readout got 93.54% paired endings but only 18.24% changes. EE must retain a direct consequence metric.
+
+
+[December 25 · The whole trajectory and the unchosen action](TRAJECTORIES.md)
