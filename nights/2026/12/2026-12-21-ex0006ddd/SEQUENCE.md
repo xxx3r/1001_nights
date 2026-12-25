@@ -20,3 +20,8 @@ Use the original 16 ordered pairs × 64 balanced starts, six total transitions, 
 
 ## 03 · The dream
 Only after qualified composition and parent acquisition, run the [forked intervention protocol](DDD-03.md). Hold out entire learners and descendants, pair identical parents, vary optimizer memory, forecast before updating, then execute. Include actual rehearsal cost. Keep the original 10% error reduction and ordering gates. Reserve planning for demonstrated action-sensitive predictions. Freeze fresh seeds, hardware, budgets and actual scorer before each dependent night. No threshold rescue.
+
+
+## December 24 · The Interpreter
+
+[02A](02A/README.md) remains a paired failure. [02AA](02AA/README.md) qualified DI and EI on eight fresh worlds. The proposed superiority of inverse training failed. A frozen decoder swap improved all 24 paired comparisons but DH gained 381 hits and lost 73. Keep both outcomes. Continue with DI and EI as specified, without promoting the best orthogonal arm. Follow #15 for 02B, 02BB and Memory. Later stages retain their gates.
