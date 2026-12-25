@@ -10,3 +10,5 @@ A new dancer has heard a thousand songs. Can that experience help on the first b
 4. Run disposable copies only. Never write to the base checkpoint. Hold larger models until a smaller run establishes what scaling would test. No language-model training or result in this PR.
 
 [Howard and Ruder, ULMFiT](https://aclanthology.org/P18-1031/) motivates testing sample efficiency. Its text classification results do not predict performance on these worlds. #14, #16 and #17 provide the controlled numerical counterparts. DDD-03 remains separate.
+
+[December 25 · The whole trajectory and the unchosen action](TRAJECTORIES.md)
