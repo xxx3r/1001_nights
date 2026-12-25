@@ -21,3 +21,6 @@ The complete state Sₙ also contains learner parameters, optimizer state and re
 Primary proposal: reduce realized false permissions under delayed shift versus the strongest qualified conventional retention policy while preserving rare valid reachability and routine accuracy within frozen margins. Report forecasting and decision utility separately. If outcomes are indistinguishable, predictive value is unresolved. Penalize blanket abstention via lost coverage. Include predictor training, probe access, memory traffic, simulation, verification and rollback in lifecycle cost.
 
 **Boundary.** Continuous tensor changes describe dynamics. Evidence for continual learning requires measured acquisition and retention across sequential updates. Planning across several writes is a later question. [DDD](https://github.com/xxx3r/1001_nights/pull/14) motivates the model. Neither paper supplies a guarantee of protection.
+
+
+[December 24 · Paired evidence and forecast addendum](FORKS.md)
