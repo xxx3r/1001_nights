@@ -20,9 +20,3 @@ parents/ contains exact selected arrays from the 02AA world archives. parent.sha
 World-number NPZ and JSON files hold raw arrays and per-world branch metrics. The c prefix marks compression. branches.csv uses worstRule out of 256, minWorld out of 1024, medianWorldError as median of world medians. compression.csv includes paired gains and losses. selective.csv uses zero-based within-world row indices. All models share starts. In run.py, the internal state uses 16 coordinates and the predictor uses 96 features. R is a privileged fitted reference, BI endpoint-only, O orthogonal, H independent readout with starred inverse variants. See FREEZE.md for exact tests.
 
 Branch timing summed to 3.045 CPU seconds inside run.py model loops, excluding teacher preparation, file operations outside the timer, compression, audits and upstream training. Widths 16/15/12/8 transmit 128/120/96/64 bytes per float64 state before metadata. A shared 16 by 12 basis costs 1,536 bytes plus projection and reconstruction work. No end-to-end compute or storage advantage established.
-
-## GitHub reconstruction
-
-The full original archive EX0006DDD_02B_The_Invisible_Choreography.zip (SHA-256 bf36a651ac886d02fa56a4fe68b975c0485ecc0e285c80d51fa9199109df7dc0) remains with the owner. The repository carries the original textual receipts plus exact array reconstruction. Use the pinned environment above and SciPy. In a disposable copy first verify the text with `grep -v '\.npz$' MANIFEST.sha256 | sha256sum -c -`. Run `python parents.py` to rebuild frozen 02AA checkpoints from #14 and verify their hashes. Follow the regeneration commands above. Check all rebuilt arrays with `grep '\.npz$' MANIFEST.sha256 | sha256sum -c -`. Platform drift can change hashes. Never overwrite original timing receipts.
-
-Related work in #15. The 260 cases are for development only. Any generalization claim requires fresh fixtures.
