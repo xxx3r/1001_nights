@@ -1,5 +1,7 @@
 # EX0006DDD · The Choreographer
 
+[December 28 evidence index](../2026-12-28-ex0006ddd-close/README.md) · 01 through 02B⁷ closed. 02C and 03 remain prospective. The original proposal follows.
+
 *What will practicing this movement turn the surfer into?*
 
 December 21, 2026 · M's proposal, AI-assisted design. Three separate prospective nights. **NOT FROZEN · NOT RUN.** [Story and references](references.md) · [DD evidence](https://github.com/xxx3r/1001_nights/blob/5cfd58881963dcd76bdcbe6eb4c7989f432011d9/nights/2026/12/2026-12-20-ex0006dd/README.md) · [Accursed Memory](https://github.com/xxx3r/1001_nights/pull/10).

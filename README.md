@@ -7,6 +7,8 @@ Independent apprenticeship in empirical AI alignment: evaluations, oversight, re
 >
 > **Question → Formalization → Implementation → Evidence → Criticism.**
 
+[SOMNIA · DDD evidence through The False Calm](nights/2026/12/2026-12-28-ex0006ddd-close/README.md) · [Open roadmap #15](https://github.com/xxx3r/1001_nights/issues/15)
+
 ## Why this exists
 
 This is a small, independent apprenticeship in empirical AI alignment, built to strengthen a human researcher's mathematical, coding, experimental and explanatory abilities without becoming a single sprawling project. 
