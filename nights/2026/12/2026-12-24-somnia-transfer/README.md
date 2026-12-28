@@ -12,3 +12,5 @@ A new dancer has heard a thousand songs. Can that experience help on the first b
 [Howard and Ruder, ULMFiT](https://aclanthology.org/P18-1031/) motivates testing sample efficiency. Its text classification results do not predict performance on these worlds. #14, #16 and #17 provide the controlled numerical counterparts. DDD-03 remains separate.
 
 [December 25 · The whole trajectory and the unchosen action](TRAJECTORIES.md)
+
+[December 28 · Carry B⁷ conditional reliability into the post-E/EE transfer plan](WITNESSES.md) · Planning only.
