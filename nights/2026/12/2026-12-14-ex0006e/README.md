@@ -36,3 +36,5 @@ Both proposals remain **NOT FROZEN / NOT RUN**. E can stand alone. EE depends on
 
 
 [The dancer writes a rule](DANCER.md) · [Arithmetic tensor geometry and intervention calculus](INTERACTIONS.md). December 23 proposals. E and EE remain unrun.
+
+[December 28 · Protect paired benefits and harms through B⁷](WITNESSES.md) · Planning only.
