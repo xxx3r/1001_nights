@@ -1,0 +1,12 @@
+Repeated train inputs on test panel with identical rule 28 of 8192
+Relative G matrix error: min, median, max [0.37968001 0.39685446 0.41192755]
+A step median [0.13877494] unseen hits 5194 of 8164 all steps hit 5214
+B step median [0.05391508 0.10022687 0.13827308] unseen hits 5270 of 8164 all steps hit 5290
+C step median [0.1438446  0.16459516 0.13291032] unseen hits 5768 of 8164 all steps hit 1670
+D step median [0.05373614 0.09998722 0.13807589] unseen hits 5276 of 8164 all steps hit 5296
+E step median [0.0537735  0.0999608  0.13814489] unseen hits 5283 of 8164 all steps hit 5303
+F step median [0.1384534] unseen hits 5221 of 8164 all steps hit 5241
+G step median [0.06062852 0.10743553 0.1397736 ] unseen hits 5176 of 8164 all steps hit 5189
+C lower errors than B [   1  108 5571] both correct, B only, candidate only, neither [5084  206  706 2196]
+D lower errors than B [5394 5002 4522] both correct, B only, candidate only, neither [5254   36   42 2860]
+E lower errors than B [4755 4512 4206] both correct, B only, candidate only, neither [5242   48   61 2841]

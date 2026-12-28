@@ -1,0 +1,3 @@
+[Closed receipt](NIGHT_CARD.md) · [Coordinate check](MECHANISM.md) · [Reproduction](AUDIT.md)
+
+Full archive EX0006DDD_02A_Language_of_Movement.zip SHA-256 a7e0cd02d1a0b7df807cdef74c1df73a384ab95757b3516fb5481175562a2f50 delivered privately to owner. GitHub includes all text members and the full manifest. Original NPZ arrays are in the archive. For text-only verification here, run grep -v '\.npz$' MANIFEST.sha256 | sha256sum -c - in this directory. For full verification use the original ZIP. Fresh regeneration in a separate copy via python run.py is a reproduction attempt, not recovery of original bytes.

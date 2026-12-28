@@ -1,0 +1,5 @@
+DO maximum component orthogonality gap 2.220446049250313e-15 max squared-error discrepancy 2.6867397195928788e-14
+EO maximum component orthogonality gap 2.6645352591003757e-15 max squared-error discrepancy 1.4988010832439613e-14
+BO maximum component orthogonality gap 2.4424906541753444e-15 max squared-error discrepancy 1.3766765505351941e-14
+DI maximum component orthogonality gap 0.1894528126560766 max squared-error discrepancy 0.31587137155322154
+EI maximum component orthogonality gap 0.1204757880210825 max squared-error discrepancy 0.19656994438781616
