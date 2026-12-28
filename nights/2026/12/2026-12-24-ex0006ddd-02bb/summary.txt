@@ -1,0 +1,124 @@
+                   live      reset  absolute    clean      dot
+H  mode                                                       
+3  alternate  251.19271  256.00000   0.41666  0.27515  0.03241
+   stay       220.21875  255.34375   0.54932  0.37673  0.06282
+   switch     249.11458  253.86458   0.42818  0.37540 -0.00026
+6  alternate  117.45833  253.95833   0.83869  0.47976  0.13665
+   stay        68.06250  241.85938   1.19993  0.69712  0.28460
+   switch      86.92188  208.60417   0.92244  0.66718 -0.00416
+12 alternate   14.43750  140.50000   2.06412  1.26188  0.75859
+   stay         5.54688   63.26562   3.32669  2.14114  1.75593
+   switch       4.56771   31.91146   2.53469  1.90122 -0.02574
+lower after switch     live  reset  absolute  clean  dot
+H                                    
+3      0     16        16     11   16
+6      0     16        16     16   16
+12    12     16        16     16   16
+directed worlds              live    reset  absolute   clean     dot
+arm world                                           
+DI  12101  0.1667 -27.2500   -0.7645 -0.2089 -1.7741
+    12102 -1.4167 -37.1667   -0.8010 -0.2409 -1.9651
+    12103 -4.0000 -43.5833   -0.6896 -0.1998 -1.4367
+    12104 -1.0000 -32.4167   -0.8497 -0.2470 -2.0161
+    12105 -0.8333 -32.9167   -0.8134 -0.2085 -1.8612
+    12106 -0.3333 -35.8333   -0.8021 -0.2039 -1.9327
+    12107 -1.0000 -29.0833   -0.7117 -0.2797 -1.4101
+    12108 -1.0000 -18.6667   -0.7929 -0.2606 -1.7425
+EI  12101  1.1667 -26.8333   -0.8169 -0.2551 -1.8063
+    12102  0.2500 -27.4167   -0.9120 -0.2925 -2.0753
+    12103 -1.1667 -48.9167   -0.7254 -0.1834 -1.6349
+    12104 -1.3333 -23.8333   -0.8575 -0.2795 -1.9945
+    12105 -0.5833 -26.1667   -0.8574 -0.2349 -1.9789
+    12106 -1.8333 -35.4167   -0.7701 -0.1968 -1.8159
+    12107 -3.1667 -30.7500   -0.7496 -0.2944 -1.4718
+    12108  0.4167 -25.4167   -0.7582 -0.2530 -1.5907
+             stay  switch   both  delta
+method                                 
+difference  29358   31811  28969   5931
+endpoint    30769   32489  30644   5903
+joint       30778   32488  30650   5976
+raw         28188   31949  27846   2144
+            stay  switch  both  delta
+method                               
+difference   867     969   857     94
+endpoint     939    1002   929     96
+joint        939    1004   927     92
+raw          832     975   809     29
+            absdelta       cos
+method                        
+difference  0.369458  0.979337
+endpoint    0.370172  0.979226
+joint       0.369314  0.979368
+raw         0.425744  0.972756
+             stay  switch   both  delta
+method                                 
+foil          433     491    281     36
+full        28188   31949  27846   2144
+identity    28186   31948  27843   2142
+mixed       28192   31948  27849   2143
+pca           693     753    441     31
+protected     543     607    338     27
+random        177     185    104      8
+supervised    670     766    430     38
+            stay  switch  both  delta
+method                               
+foil           4       4     1      0
+full         832     975   809     29
+identity     830     975   809     29
+mixed        831     975   809     29
+pca           11      12     4      0
+protected      5       9     4      0
+random         1       2     1      0
+supervised     8      11     3      0
+            absdelta       cos
+method                        
+foil        0.903130  0.866458
+full        0.425744  0.972756
+identity    0.425745  0.972756
+mixed       0.425744  0.972756
+pca         0.848526  0.882395
+protected   0.853585  0.880769
+random      1.002093  0.828404
+supervised  0.844364  0.883283
+             lost  gain  saturation
+method                             
+foil        27570     5           0
+full            0     0           0
+identity        8     5           0
+mixed           4     7           0
+pca         27410     5           0
+protected   27508     0           0
+random      27744     2           0
+supervised  27420     4           0
+joint endpoint      stay  switch  both  delta
+min    -3      -1    -2     -5
+max     4       2     3     12
+sum     9      -1     6     73 stay      15
+switch     3
+both      15
+delta     16
+dtype: int64
+protected foil      stay  switch  both  delta
+min   -17     -11   -13     -4
+max    16      20    12      2
+sum   110     116    57     -9 stay      23
+switch    24
+both      21
+delta      9
+dtype: int64
+mixed pca       stay  switch   both  delta
+min    804     954    797     29
+max    922     999    928    174
+sum  27499   31195  27408   2112 stay      32
+switch    32
+both      32
+delta     32
+dtype: int64
+mixed identity      stay  switch  both  delta
+min    -1      -1    -1      0
+max     3       1     3      1
+sum     6       0     6      1 stay      5
+switch    1
+both      6
+delta     1
+dtype: int64
